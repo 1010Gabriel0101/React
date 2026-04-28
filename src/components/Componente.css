@@ -1,0 +1,13 @@
+.componente-container {
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 15px;
+  color: #333;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.componente-titulo {
+  color: #61dafb;
+  margin-bottom: 5px;
+}
